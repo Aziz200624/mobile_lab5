@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .flex-center {
+    @apply flex items-center justify-center;
+  }
+}
+
+@layer components {
+  .offer-card {
+    @apply p-5 rounded-2xl bg-white/70 border border-white/50 shadow-sm;
+  }
+}
